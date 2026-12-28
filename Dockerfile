@@ -275,9 +275,9 @@ RUN make -C /usr/src/linux INSTALL_HDR_PATH=/usr/local headers_install
 
 # http://download.virtualbox.org/virtualbox/
 # updated via "update.sh"
-ENV VBOX_VERSION=7.2.22
+ENV VBOX_VERSION=7.2.24
 # https://www.virtualbox.org/download/hashes/$VBOX_VERSION/SHA256SUMS
-ENV VBOX_SHA256=fc41354d8b974051fa33ca5a4f9c999a58c6e0dfc595b02a924a544392234b3d
+ENV VBOX_SHA256=6efb75ecc1faf55354bf8149a6e812c5de6f352370caf1153e110c2a03e8ae0f
 # (VBoxGuestAdditions_X.Y.Z.iso SHA256, for verification)
 
 RUN wget -O /vbox.iso "https://download.virtualbox.org/virtualbox/$VBOX_VERSION/VBoxGuestAdditions_$VBOX_VERSION.iso"; \
